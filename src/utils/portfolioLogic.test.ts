@@ -33,10 +33,11 @@ import {
 
 test('filters projects by category and search query accurately', () => {
   const year3 = filterProjects(INITIAL_PORTFOLIO_DATA.projects, 'NUS Year 3', '');
-  assert.equal(year3.length, 2);
+  assert.equal(year3.length, 3);
   assert.equal(year3[0].id, 'permeable-sports-corridor');
-  assert.equal(year3[0].plates.length, 9);
+  assert.equal(year3[0].plates.length, 10);
   assert.equal(year3[1].id, '3rs-heritage-rethought');
+  assert.equal(year3[2].id, 'stretchable-skybridge-ar3223');
 
   const revitProjects = filterProjects(INITIAL_PORTFOLIO_DATA.projects, 'All', 'Revit');
   assert.equal(revitProjects.length, 2);
@@ -54,7 +55,7 @@ test('filters projects by category and search query accurately', () => {
   );
   assert.equal(combinedOpenCelmer.length, 1);
   assert.equal(combinedOpenCelmer[0].id, 'open-celmer');
-  assert.equal(combinedOpenCelmer[0].plates.length, 16);
+  assert.equal(combinedOpenCelmer[0].plates.length, 17);
   assert.equal(
     INITIAL_PORTFOLIO_DATA.projects.some((p) => p.id === 'oppenheimer-two-sides'),
     false
@@ -64,7 +65,7 @@ test('filters projects by category and search query accurately', () => {
   assert.equal(year1.length, 1);
   assert.equal(year1[0].id, 'the-flow-form-finding');
   assert.equal(year1[0].year, '2023');
-  assert.equal(year1[0].plates.length, 2);
+  assert.equal(year1[0].plates.length, 4);
 });
 
 test('cross-highlights experiences and projects by selected skill', () => {
@@ -75,6 +76,10 @@ test('cross-highlights experiences and projects by selected skill', () => {
   assert.equal(matchedExp.has('exp-dp'), true);
   assert.equal(matchedExp.has('exp-uci'), true);
   assert.equal(matchedExp.has('exp-gmp'), false);
+
+  const matchedRhinoExp = getMatchingExperienceIds(INITIAL_PORTFOLIO_DATA.experiences, 'Rhino');
+  assert.equal(matchedRhinoExp.has('exp-uci-2026'), true);
+  assert.equal(matchedRhinoExp.has('exp-gmp'), true);
 });
 
 test('validates required project and experience fields without silent fallbacks', () => {
@@ -254,7 +259,18 @@ test('localizes portfolio data to Simplified Chinese while preserving canonical 
 
   assert.equal(zhData.projects[0].title, '渗透式运动走廊');
   assert.equal(zhData.projects[0].category, 'NUS Year 3');
-  assert.ok(filterProjects(zhData.projects, 'NUS Year 3', '').length === 2);
+  assert.ok(filterProjects(zhData.projects, 'NUS Year 3', '').length === 3);
+  assert.ok(filterProjects(zhData.projects, 'M.Arch Exchange', '').length === 1);
+  assert.ok(filterProjects(zhData.projects, 'Professional', '').length === 0);
+  assert.equal(INITIAL_PORTFOLIO_DATA.projects.length, 12);
+  assert.equal(
+    INITIAL_PORTFOLIO_DATA.projects.some((p) => p.id === 'paya-lebar-spatial-advisory'),
+    false
+  );
+  assert.equal(INITIAL_PORTFOLIO_DATA.experiences.length, 4);
+  assert.equal(INITIAL_PORTFOLIO_DATA.experiences[0].id, 'exp-uci-2026');
+  assert.equal(INITIAL_PORTFOLIO_DATA.experiences[0].period, 'May 2026 – Sep 2026');
+  assert.equal(zhData.experiences[0].period, '2026年5月 – 2026年9月');
   assert.equal(zhData.models[0].title, '渗透式运动走廊');
   assert.equal(zhData.models[3].variants?.length, 6);
   assert.equal(zhData.models[3].variants?.[0].label, 'RC 终版空间框架');
@@ -282,8 +298,12 @@ test('resolves bidirectional project-model links and project deep-link URLs', ()
     '3rs-heritage-rethought'
   );
   assert.equal(
+    findLinkedModelId('ar2328-structural-systems', INITIAL_PORTFOLIO_DATA.models),
+    'ar2328-structural-systems'
+  );
+  assert.equal(
     findLinkedProjectId('ar2328-structural-systems', INITIAL_PORTFOLIO_DATA.projects),
-    null
+    'ar2328-structural-systems'
   );
 
   assert.equal(parseProjectIdFromSearch('?lang=zh&project=open-celmer'), 'open-celmer');

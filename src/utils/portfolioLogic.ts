@@ -587,6 +587,7 @@ export const PROJECT_MODEL_LINKS: ReadonlyArray<{ projectId: string; modelId: st
   { projectId: 'permeable-sports-corridor', modelId: 'y3s2-permeable-sports-corridor' },
   { projectId: '3rs-heritage-rethought', modelId: 'y3s1-model' },
   { projectId: 'bend-boo-climatic-facade', modelId: 'y2s2-bend-boo' },
+  { projectId: 'ar2328-structural-systems', modelId: 'ar2328-structural-systems' },
   { projectId: 'open-celmer', modelId: 'y2s1-open-celmer' },
 ];
 

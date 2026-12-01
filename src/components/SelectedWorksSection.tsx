@@ -28,6 +28,7 @@ interface SelectedWorksSectionProps {
 
 const CATEGORIES: CategoryFilter[] = [
   'All',
+  'M.Arch Exchange',
   'NUS Year 3',
   'NUS Year 2',
   'NUS Year 1',

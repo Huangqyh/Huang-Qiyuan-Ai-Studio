@@ -464,6 +464,7 @@ export function ContentManagerDrawer({
                       }
                       className="w-full px-3 py-2 text-sm bg-white border border-[#DFDED8] rounded-md focus:outline-none focus:border-[#9E3B2E]"
                     >
+                      <option value="M.Arch Exchange">M.Arch Exchange</option>
                       <option value="NUS Year 3">NUS Year 3</option>
                       <option value="NUS Year 2">NUS Year 2</option>
                       <option value="NUS Year 1">NUS Year 1</option>

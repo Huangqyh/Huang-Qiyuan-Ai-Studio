@@ -35,7 +35,7 @@ export const INITIAL_PORTFOLIO_DATA: PortfolioData = {
       highlights: [
         'Translated site probes of urban fences and drainage grates into a modular joint, permeability, subtraction, rotation, and hinged-rib tectonic system.',
         'Choreographed a continuous spatial gradient from Open & Flat (running track), through Open yet Enclosed, to Closed & Gradual (indoor stadium).',
-        'Designed a 1:200 dual-use carpark and community white space with water collection beneath a lightweight permeable mesh first-floor activity atrium.',
+        'Designed a 1:200 dual-use carpark and Sponge City white space with rainwater harvesting beneath a lightweight permeable mesh activity atrium.',
       ],
       featured: true,
       plates: [
@@ -102,6 +102,13 @@ export const INITIAL_PORTFOLIO_DATA: PortfolioData = {
           plateNumber: 'PL. 09',
           scale: 'A1 Detail',
         },
+        {
+          id: 'y3s2-p10',
+          imageUrl: '/assets/portfolio/y3s2/10-exploded-rib-axonometric.jpg',
+          caption: 'Exploded Skeletal Rib & Spatial Layering Axonometric',
+          plateNumber: 'PL. 10',
+          scale: 'Axonometric',
+        },
       ],
     },
     {
@@ -111,17 +118,17 @@ export const INITIAL_PORTFOLIO_DATA: PortfolioData = {
       category: 'NUS Year 3',
       year: '2025',
       studioOrContext: 'NUS Studio CM · Year 3 Sem 1',
-      location: 'Singapore Conservation District',
+      location: 'Tanjong Pagar Conservation District, Singapore',
       scale: '1:50 & 1:100',
       tools: ['Rhino', 'AutoCAD', 'Illustrator', 'Photoshop'],
       summary:
-        'Living conservation system disassembling traditional Singapore shophouses into an adaptable kit-of-parts for clinics, restaurants, and museums.',
+        'Living conservation system disassembling Tanjong Pagar shophouses into an adaptable kit-of-parts informed by meso-urban circulation and surveillance diagnostics.',
       description:
-        'Observing the tension between strict retention policies and evolving contemporary urban life in Singapore’s shophouse districts, this thesis proposes a living conservation system. Through understanding, disassembly, reassembly, and refinement, elemental parts—roofs, walls, columns, frames, and thresholds—are catalogued and redeployed across multiple urban sites under three distinct repair strategies: Selective Retention (The Restaurant), Corrective Restoration (The Clinic), and Creative Repair (The Museum).',
+        'Observing the tension between strict retention policies and evolving contemporary urban life in Singapore’s Tanjong Pagar conservation district, this thesis pairs macro-to-micro urban diagnostics (mapping morning-to-evening pedestrian flows, informal desire lines, and 15 active/passive glitch sites) with a living conservation system. Through understanding, disassembly, reassembly, and refinement, elemental parts—roofs, walls, columns, frames, and thresholds—are catalogued and redeployed under three repair strategies: Selective Retention (The Restaurant), Corrective Restoration (The Clinic), and Creative Repair (The Museum).',
       highlights: [
+        'Mapped Tanjong Pagar morning, afternoon, and evening pedestrian flows alongside 15 micro-site urban glitches (Active/Passive Nodes × High/Low Undercurrents).',
         'Catalogued 30+ modular shophouse tectonic components into an exploded architectural kit-of-parts.',
-        'Tested across primary district plots and two contrasting alternate sites (B3 Tight Modern & C2 Wide Natural).',
-        'Developed full 1:50 district plans, longitudinal sections, and 1:100 typology assemblies with materiality schedules.',
+        'Developed full 1:50 district plans, longitudinal sections, and 1:100 typology assemblies across contrasting plots (B3 Tight Modern & C2 Wide Natural).',
       ],
       featured: true,
       plates: [
@@ -181,6 +188,27 @@ export const INITIAL_PORTFOLIO_DATA: PortfolioData = {
           plateNumber: 'PL. 08',
           scale: 'Essay',
         },
+        {
+          id: '3rs-p9',
+          imageUrl: '/assets/portfolio/3rs-additions/01-meso-pedestrian-circulation.jpg',
+          caption: 'Tanjong Pagar Macro & Meso Circulation Analysis — Morning to Evening Flows',
+          plateNumber: 'PL. 09',
+          scale: 'Urban Analysis',
+        },
+        {
+          id: '3rs-p10',
+          imageUrl: '/assets/portfolio/3rs-additions/02-micro-active-passive-nodes.jpg',
+          caption: 'Micro-Site Matrix — 15 Urban Glitches (Active/Passive Nodes × Undercurrents)',
+          plateNumber: 'PL. 10',
+          scale: 'Matrix',
+        },
+        {
+          id: '3rs-p11',
+          imageUrl: '/assets/portfolio/3rs-additions/03-tanjong-pagar-pedestrian-network.jpg',
+          caption: 'Tanjong Pagar Pedestrian Circulation, Informal Paths & Bicycle Network',
+          plateNumber: 'PL. 11',
+          scale: '1:10,000',
+        },
       ],
     },
     {
@@ -194,13 +222,13 @@ export const INITIAL_PORTFOLIO_DATA: PortfolioData = {
       scale: '1:50 Physical Model',
       tools: ['Rhino', 'Climate Studio', 'CFD', 'Illustrator', 'Photoshop'],
       summary:
-        'Bio-climatic curved bamboo facade paired with Venturi roof cowls and daylight shafts to cool tropical academic floorplates passively.',
+        'Bio-climatic curved bamboo facade paired with Venturi roof cowls, rainwater evaporative cooling, and 300 lux light-shelves to cool tropical classrooms passively.',
       description:
-        'Designed to transform repetitive academic floorplates at COM 2 into differentiated, naturally comfortable spaces. By evolving from rigid straight shading screens to a continuous curved bamboo envelope, each room gains a distinct daylight profile and view corridor. Paired with Venturi roof cowls, translucent vertical wind shafts, and movable 3rd-floor acoustic panels, the building harnesses prevailing tropical breezes and indirect sunlight.',
+        'Designed to transform repetitive academic floorplates at COM 2 into differentiated, naturally comfortable spaces. By evolving from rigid straight shading screens to a continuous curved bamboo envelope, each room (Classrooms, Canteen, Offices, and Meeting Rooms) gains a calibrated 300 lux daylight profile and view corridor. Integrated rain-collection light-shelves hydrate the porous bamboo screen for evaporative pre-cooling before dual Venturi roof canopies exhaust warm air via stack-effect wind shafts.',
       highlights: [
-        'Evaluated four physical and digital facade iterations (Bamboo, Layering, Curvature, Rotation) under 30°–150° solar angles.',
-        'Integrated dual Venturi roof canopies driving stack-effect cooling through communal wind and daylight shafts.',
-        'Fabricated detailed 1:50 architectural scale models and modular timber-bamboo facade test rigs.',
+        'Calibrated 300 lux daylight distribution across 1:125 classrooms, offices, canteen, and movable acoustic partitions using curved bamboo light-shelves.',
+        'Integrated rainwater-harvesting light-shelves that hydrate bamboo screens for evaporative pre-cooling alongside dual Venturi roof cowls.',
+        'Evaluated four facade iterations (Bamboo, Layering, Curvature, Rotation) under 30°–150° heliodon solar angles and 1:50 physical models.',
       ],
       featured: true,
       plates: [
@@ -245,6 +273,27 @@ export const INITIAL_PORTFOLIO_DATA: PortfolioData = {
           caption: 'Four Facade Options & Heliodon Solar Penetration Testing Matrix',
           plateNumber: 'PL. 14',
           scale: 'Data Matrix',
+        },
+        {
+          id: 'bb-p7',
+          imageUrl: '/assets/portfolio/bend-boo-additions/01-site-analysis-program-plans.jpg',
+          caption: '1:125 Site Topography Airflow, Program Plans & Facade Iterations',
+          plateNumber: 'PL. 15',
+          scale: '1:125',
+        },
+        {
+          id: 'bb-p8',
+          imageUrl: '/assets/portfolio/bend-boo-additions/02-daylight-300lux-lightshelf.jpg',
+          caption: '300 Lux Target Daylight Distribution & Bamboo Light-Shelf Implementation',
+          plateNumber: 'PL. 16',
+          scale: 'Daylight Study',
+        },
+        {
+          id: 'bb-p9',
+          imageUrl: '/assets/portfolio/bend-boo-additions/03-rain-evaporative-cooling.jpg',
+          caption: 'Rain-Collection Light-Shelf & Evaporative Cooling Stack Ventilation System',
+          plateNumber: 'PL. 17',
+          scale: 'Environmental System',
         },
       ],
     },
@@ -381,6 +430,163 @@ export const INITIAL_PORTFOLIO_DATA: PortfolioData = {
           plateNumber: 'PL. 16',
           scale: '1:100',
         },
+        {
+          id: 'oc-p17',
+          imageUrl: '/assets/portfolio/open-celmer/17-peck-seah-ground-plan.jpg',
+          caption: 'Peck Seah Street Ground-Floor Plan — Sinuous Central Corridor & Unit Thresholds',
+          plateNumber: 'PL. 17',
+          scale: '1:100',
+        },
+      ],
+    },
+    {
+      id: 'bernlochner-theater-conservation',
+      title: 'Bernlochner Theater Conservation',
+      subtitle: 'Historic Surface Survey, 1:50 Section & Urban Movement Analysis',
+      category: 'M.Arch Exchange',
+      year: '2026',
+      studioOrContext: 'TUM Design Studio · Landshut Conservation',
+      location: 'Landshut, Bavaria, Germany',
+      scale: '1:50 & Urban Survey',
+      tools: ['Rhino', 'AutoCAD', 'Illustrator', 'Photoshop'],
+      summary:
+        'M.Arch exchange conservation study at TUM investigating the 1841 Bernlochner Theater & Stadtsäle complex in Landshut through 1:50 archival surveys and urban movement mapping.',
+      description:
+        'Developed during M.Arch exchange studio at Technical University of Munich (TUM) under "The Beauty of Architectural Surfaces (Niemals nur oberflächlich!)", this conservation dossier documents the 19th-century Bernlochner Theater and Stadtsäle complex along the Isar River in Landshut. Combining multi-modal urban circulation mapping, bilingual annotation of historic Sheet No. 7 floor plans, and 1:50 archival longitudinal sections, the study diagnoses heritage circulation bottlenecks and historic brick-and-vault material assemblies.',
+      highlights: [
+        'Mapped multi-modal urban access around Ländtorplatz, Isarradweg cycling routes, Wittstraße transit, and backstage service loading.',
+        'Annotated historic 1840s Sheet No. 7 upper-floor theatre plans with bilingual architectural terminology for studio conservation teams.',
+        'Compiled 1:50 archival longitudinal sections and ground-floor survey drawings detailing masonry vaults, timber roof trusses, and stage fly-tower structure.',
+      ],
+      plates: [
+        {
+          id: 'bt-p1',
+          imageUrl: '/assets/portfolio/landshut/01-movement-map.jpg',
+          caption: 'Bernlochner Complex Multi-Modal Urban Movement & Access Map',
+          plateNumber: 'PL. 01',
+          scale: 'Urban Site',
+        },
+        {
+          id: 'bt-p2',
+          imageUrl: '/assets/portfolio/landshut/02-annotated-historic-plan.jpg',
+          caption: 'Annotated Historic Sheet No. 7 (1. Obergeschoss) — Bilingual Theatre Plan Legend',
+          plateNumber: 'PL. 02',
+          scale: 'Archival Plan',
+        },
+        {
+          id: 'bt-p3',
+          imageUrl: '/assets/portfolio/landshut/03-longitudinal-section-1-50.jpg',
+          caption: 'Stadttheater Landshut Longitudinal Section — Auditorium, Vaults & Fly Tower',
+          plateNumber: 'PL. 03',
+          scale: '1:50',
+        },
+        {
+          id: 'bt-p4',
+          imageUrl: '/assets/portfolio/landshut/04-ground-floor-survey.jpg',
+          caption: 'Ground-Floor Conservation Survey — Bernlochner Theater & Stadtsäle Halls',
+          plateNumber: 'PL. 04',
+          scale: '1:50 Survey',
+        },
+      ],
+    },
+    {
+      id: 'stretchable-skybridge-ar3223',
+      title: 'The Stretchable Skybridge',
+      subtitle: 'Responsive Kinetic Rope Canopy & Public Realm Urban Link',
+      category: 'NUS Year 3',
+      year: '2025',
+      studioOrContext: 'NUS AR3223 Urban Design · Year 3 Sem 1',
+      location: 'Singapore Urban Plaza',
+      scale: 'Urban Intervention',
+      tools: ['Rhino', 'Illustrator', 'Photoshop'],
+      summary:
+        'Kinetic rope-and-plank skybridge that contracts into a shaded commuter walkway by day and expands into a porous cultural canopy over public plazas at dusk.',
+      description:
+        'Developed in AR3223 Urban Design, The Stretchable Skybridge reimagines an overhead pedestrian link as a responsive public-realm instrument organized around four principles—Branding, Earth, Flow, and Incorporation. Adjustable tensioned rope walkways narrow or widen in response to MRT commuter density, shading the plaza beneath at midday while opening into an elevated exhibition and social terrace at night.',
+      highlights: [
+        'Formulated a four-pillar urban design framework (Branding, Earth, Flow, Incorporation) connecting MRT flows with rooftop and plaza life.',
+        'Designed tensioned modular rope-and-plank segments that self-regulate pedestrian density, solar shading, and cross-ventilation.',
+        'Integrated suspension hooks, lighting, and plaza seating pockets so commuters, artists, and agencies co-activate the space.',
+      ],
+      plates: [
+        {
+          id: 'sb-p1',
+          imageUrl: '/assets/portfolio/ar3223-skybridge/01-skybridge-hero.jpg',
+          caption: 'Initial Prototype — Tensioned Rope Canopy & Elevated Skybridge Perspective',
+          plateNumber: 'PL. 01',
+          scale: 'Perspective',
+        },
+        {
+          id: 'sb-p2',
+          imageUrl: '/assets/portfolio/ar3223-skybridge/02-branding-earth-sections.jpg',
+          caption: 'Branding & Earth — Day/Dusk Expansion States & Plaza Elevation Study',
+          plateNumber: 'PL. 02',
+          scale: 'Section / Elev',
+        },
+        {
+          id: 'sb-p3',
+          imageUrl: '/assets/portfolio/ar3223-skybridge/03-incorporation-flow-plan.jpg',
+          caption: 'Incorporation & Flow — Pedestrian Desire Lines, Density & Canopy Mechanics',
+          plateNumber: 'PL. 03',
+          scale: 'Plan & Diagram',
+        },
+        {
+          id: 'sb-p4',
+          imageUrl: '/assets/portfolio/ar3223-skybridge/04-plaza-canopy-perspective.jpg',
+          caption: 'Under-Canopy Spatial View — V-Strut Columns & Elevated Waffle Deck',
+          plateNumber: 'PL. 04',
+          scale: 'Perspective',
+        },
+      ],
+    },
+    {
+      id: 'ar2328-structural-systems',
+      title: 'AR2328 Structural Systems',
+      subtitle: 'RC Shear Wall, Long-Span Steel Frame & Load-Path Prototyping',
+      category: 'NUS Year 2',
+      year: '2024',
+      studioOrContext: 'NUS AR2328 Structural Systems · Year 2 Sem 1',
+      location: 'NUS Architecture Studio, Singapore',
+      scale: '1:15 & 1:30 Structural Models',
+      tools: ['Rhino', 'AutoCAD', 'Illustrator', 'Laser Cutting'],
+      summary:
+        'Structural tectonics investigation sizing reinforced-concrete shear walls and 9m-span rigid steel girder frames through analytical calculations and laser-cut models.',
+      description:
+        'Completed in AR2328 (Architectural Tectonics and Structural Systems), this module pairs first-principles span-to-depth structural sizing with physical and digital modeling. Across reinforced-concrete wall-and-slab cores and 4.5m/9.0m rigid steel girder frames (400×200mm and 600×300mm beams, 225×225×16mm hollow columns, 150–300mm slabs), each structural iteration was tested via laser-cut basswood rigs and interactive 3D models.',
+      highlights: [
+        'Calculated primary/secondary girder depths, slab thicknesses (L/30), and column buckling profiles across 4.5m and 9.0m structural bays.',
+        'Resolved reinforced-concrete shear wall cores and diagonal bracing load paths alongside six interactive WebGL study models.',
+        'Fabricated physical laser-cut structural frame models to verify joint rigidity and assembly sequencing.',
+      ],
+      plates: [
+        {
+          id: 'ar2328-p1',
+          imageUrl: '/assets/portfolio/ar2328/01-rc-wall-presentation.jpg',
+          caption: 'RC Shear Wall Structure — Orthographic Plans, Sections & Slab Iterations',
+          plateNumber: 'PL. 01',
+          scale: 'Structural Sheet',
+        },
+        {
+          id: 'ar2328-p2',
+          imageUrl: '/assets/portfolio/ar2328/02-girder-slab-sizing.jpg',
+          caption: 'Steel Rigid Frame Structure — Member Sizing Calculations & Physical Model Views',
+          plateNumber: 'PL. 02',
+          scale: '1:15 & 1:30',
+        },
+        {
+          id: 'ar2328-p3',
+          imageUrl: '/assets/portfolio/ar2328/03-rc-wall-model.jpg',
+          caption: 'Reinforced Concrete Core & Braced Wall Axonometric',
+          plateNumber: 'PL. 03',
+          scale: '3D Axonometric',
+        },
+        {
+          id: 'ar2328-p4',
+          imageUrl: '/assets/portfolio/ar2328/04-spatial-structural-frame.jpg',
+          caption: 'Cantilevered Spatial Frame & V-Strut Load Transfer Study',
+          plateNumber: 'PL. 04',
+          scale: '3D Axonometric',
+        },
       ],
     },
     {
@@ -396,7 +602,7 @@ export const INITIAL_PORTFOLIO_DATA: PortfolioData = {
       summary:
         'Empirical tectonic and daylight performance analysis of Kengo Kuma’s cable-strung ceramic tile facade through physical test boxes and solar equinox simulations.',
       description:
-        'An analytical study dissecting the structural tension wires, L-shaped steel fin supports, and reflective water ponds of the Xinjin Zhi Art Museum. Two physical facade iterations were constructed and measured outdoors under parallel and perpendicular solar orientations—comparing tile colour transmittance (55% vs 25% coverage) and double-layered light filtering.',
+        'An analytical study dissecting the structural tension wires, L-shaped steel fin supports, and reflective water ponds of the Xinjin Zhi Art Museum. Two physical facade iterations were constructed and measured outdoors under parallel and perpendicular solar orientations—comparing tile colour transmittance (55% vs 25% coverage) and double-layered light filtering, directly informing the subsequent Bend-Boo bamboo light-shelf retrofit.',
       highlights: [
         'Detailed cable-tension, wire clip, and L-frame cantilever force diagrams for suspended roof tiles.',
         'Recorded real-world lux luminosity and thermal delta datasets across solstice and equinox timings.',
@@ -454,6 +660,20 @@ export const INITIAL_PORTFOLIO_DATA: PortfolioData = {
             'Panel II · Balance & Kinetic Lofting — Rock-Climbing Movement Mapping, Isometric Study & Physical Prototypes',
           plateNumber: 'PL. 02',
           scale: 'Final Panel II',
+        },
+        {
+          id: 'y1-flow-p3',
+          imageUrl: '/assets/portfolio/y1-the-flow/03-final-model-render.jpg',
+          caption: 'Final Kinetic Lofted Form — White Studio Render',
+          plateNumber: 'PL. 03',
+          scale: '3D Render',
+        },
+        {
+          id: 'y1-flow-p4',
+          imageUrl: '/assets/portfolio/y1-the-flow/04-final-model-perspective.jpg',
+          caption: 'Dual-Material Casting Study — Plaster Core & Cast Envelope',
+          plateNumber: 'PL. 04',
+          scale: '3D Render',
         },
       ],
     },
@@ -553,6 +773,19 @@ export const INITIAL_PORTFOLIO_DATA: PortfolioData = {
     },
   ],
   experiences: [
+    {
+      id: 'exp-uci-2026',
+      company: 'UCI International',
+      role: 'Architectural Trainee',
+      location: 'Singapore',
+      period: 'May 2026 – Sep 2026',
+      tools: ['Rhino', 'AutoCAD', 'SketchUp'],
+      highlights: [
+        'Developed residential interior design proposals and spatial layouts, translating client briefs into coordinated 3D Rhino/SketchUp studies and AutoCAD drawings.',
+        'Conducted on-site visits to inspect existing spatial conditions and record measured surveys to inform design development and revisions.',
+        'Participated hands-on in material selection, evaluating and choosing brick and tile finishes with the studio to align aesthetic intent with site buildability.',
+      ],
+    },
     {
       id: 'exp-gmp',
       company: 'GMP Architects (von Gerkan, Marg and Partners)',

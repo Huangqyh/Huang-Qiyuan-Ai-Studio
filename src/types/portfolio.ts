@@ -1,4 +1,5 @@
 export type ProjectCategory =
+  | 'M.Arch Exchange'
   | 'NUS Year 3'
   | 'NUS Year 2'
   | 'NUS Year 1'
