@@ -228,10 +228,10 @@ export function CurriculumVitaeSection({
                                 {exp.highlights.map((bullet, idx) => (
                                   <li key={idx} className="flex items-start gap-2.5">
                                     <span
-                                      className="font-mono-tabular text-[11px] text-[#9A9890] mt-1 shrink-0"
+                                      className="font-mono-tabular text-[11px] text-[#9E3B2E] mt-0.5 shrink-0"
                                       aria-hidden="true"
                                     >
-                                      —
+                                      •
                                     </span>
                                     <span>{bullet}</span>
                                   </li>

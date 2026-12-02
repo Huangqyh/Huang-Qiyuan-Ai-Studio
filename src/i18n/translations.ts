@@ -428,7 +428,7 @@ const ZH_PROFILE: Partial<ProfileInfo> = {
   location: '新加坡 & 上海',
   availability: '开放建筑事务所实习与研究合作机会',
   statement:
-    '新加坡国立大学建筑学本科（辅修经济学）暨慕尼黑工业大学交换生，拥有新加坡与上海建筑事务所实习经验——将适应性遗产保护、被动式热带气候构造、Rhino/Revit/AutoCAD 协同交付与 CEA 注册房产空间可视化融为一体。',
+    '新加坡国立大学建筑学本科（辅修经济学）暨慕尼黑工业大学交换生，拥有新加坡与上海建筑事务所实习经验，将适应性遗产保护、被动式热带气候构造、Rhino/Revit/AutoCAD 协同交付与 CEA 注册房产空间可视化融为一体。',
   heroPlateCaption: 'PL. 00 · 传统庭院门槛空间，铅笔与钢笔写生研究',
 };
 
@@ -497,7 +497,7 @@ const ZH_PROJECTS: Record<
     },
   },
   '3rs-heritage-rethought': {
-    title: "3R's V.2 — 重思遗产保护",
+    title: "3R's V.2：重思遗产保护",
     subtitle: '新加坡传统店屋的适应性“构件工具箱”保护体系',
     studioOrContext: 'NUS Studio CM · 大三上学期',
     location: '新加坡丹戎巴葛历史保护街区',
@@ -526,7 +526,7 @@ const ZH_PROJECTS: Record<
     },
   },
   'bend-boo-climatic-facade': {
-    title: 'Bend-Boo — 弯曲竹构气候表皮改造',
+    title: 'Bend-Boo：弯曲竹构气候表皮改造',
     subtitle: 'NUS COM 2 教学楼被动式文丘里通风与曲面竹构立面设计',
     studioOrContext: 'NUS 气候生态与建筑 · 大二下学期',
     location: '新加坡国立大学肯特岗校区',
@@ -845,7 +845,7 @@ const ZH_EDUCATION: Record<string, Partial<EducationItem>> = {
     honours: '德国 · 慕尼黑与兰茨胡特',
     coursework: [
       '建筑表皮之美（伯恩洛赫纳历史剧院保护设计室）',
-      '材料工艺与绘图 — 砖砌体、石灰砂浆与湿壁画地层学',
+      '材料工艺与绘图（砖砌体、石灰砂浆与湿壁画地层学）',
       '历史剧场适应性再利用与实测遗产调研',
     ],
   },

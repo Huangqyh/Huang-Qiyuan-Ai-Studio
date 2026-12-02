@@ -8,7 +8,7 @@ export const INITIAL_PORTFOLIO_DATA: PortfolioData = {
     location: 'Singapore & Shanghai',
     availability: 'Open to Architectural Internships & Collaborations',
     statement:
-      'Architecture undergraduate at NUS (Minor in Economics) and TUM exchange student with traineeships across Singapore and Shanghai — combining adaptive heritage conservation, passive tropical tectonics, coordinated Rhino/Revit/AutoCAD delivery, and CEA-registered real estate spatial visualization.',
+      'Architecture undergraduate at NUS (Minor in Economics) and TUM exchange student with traineeships across Singapore and Shanghai, combining adaptive heritage conservation, passive tropical tectonics, coordinated Rhino/Revit/AutoCAD delivery, and CEA-registered real estate spatial visualization.',
     email: 'huangqiyuan@u.nus.edu',
     phone: '(+65) 9720 0380',
     linkedinUrl: 'https://www.linkedin.com/in/huangqiyuan',
@@ -113,7 +113,7 @@ export const INITIAL_PORTFOLIO_DATA: PortfolioData = {
     },
     {
       id: '3rs-heritage-rethought',
-      title: "3R's V.2 — Heritage Rethought",
+      title: "3R's V.2: Heritage Rethought",
       subtitle: 'Kit-of-Parts Conservation Framework for Singapore Shophouses',
       category: 'NUS Year 3',
       year: '2025',
@@ -213,7 +213,7 @@ export const INITIAL_PORTFOLIO_DATA: PortfolioData = {
     },
     {
       id: 'bend-boo-climatic-facade',
-      title: 'Bend-Boo — Climatic Bamboo Facade',
+      title: 'Bend-Boo: Climatic Bamboo Facade',
       subtitle: 'Passive Venturi Ventilation Retrofit for NUS COM 2',
       category: 'NUS Year 2',
       year: '2025',
@@ -222,12 +222,12 @@ export const INITIAL_PORTFOLIO_DATA: PortfolioData = {
       scale: '1:50 Physical Model',
       tools: ['Rhino', 'Climate Studio', 'CFD', 'Illustrator', 'Photoshop'],
       summary:
-        'Bio-climatic curved bamboo facade paired with Venturi roof cowls, rainwater evaporative cooling, and 300 lux light-shelves to cool tropical classrooms passively.',
+        'Bio-climatic curved bamboo facade paired with Venturi roof cowls, rainwater evaporative cooling, and 300 lux light shelves to cool tropical classrooms passively.',
       description:
-        'Designed to transform repetitive academic floorplates at COM 2 into differentiated, naturally comfortable spaces. By evolving from rigid straight shading screens to a continuous curved bamboo envelope, each room (Classrooms, Canteen, Offices, and Meeting Rooms) gains a calibrated 300 lux daylight profile and view corridor. Integrated rain-collection light-shelves hydrate the porous bamboo screen for evaporative pre-cooling before dual Venturi roof canopies exhaust warm air via stack-effect wind shafts.',
+        'Designed to transform repetitive academic floorplates at COM 2 into differentiated, naturally comfortable spaces. By evolving from rigid straight shading screens to a continuous curved bamboo envelope, each room (Classrooms, Canteen, Offices, and Meeting Rooms) gains a calibrated 300 lux daylight profile and view corridor. Integrated rain-collection light shelves hydrate the porous bamboo screen for evaporative pre-cooling before dual Venturi roof canopies exhaust warm air via stack-effect wind shafts.',
       highlights: [
-        'Calibrated 300 lux daylight distribution across 1:125 classrooms, offices, canteen, and movable acoustic partitions using curved bamboo light-shelves.',
-        'Integrated rainwater-harvesting light-shelves that hydrate bamboo screens for evaporative pre-cooling alongside dual Venturi roof cowls.',
+        'Calibrated 300 lux daylight distribution across 1:125 classrooms, offices, canteen, and movable acoustic partitions using curved bamboo light shelves.',
+        'Integrated rainwater-harvesting light shelves that hydrate bamboo screens for evaporative pre-cooling alongside dual Venturi roof cowls.',
         'Evaluated four facade iterations (Bamboo, Layering, Curvature, Rotation) under 30°–150° heliodon solar angles and 1:50 physical models.',
       ],
       featured: true,
@@ -452,9 +452,9 @@ export const INITIAL_PORTFOLIO_DATA: PortfolioData = {
       summary:
         'M.Arch exchange conservation study at TUM investigating the 1841 Bernlochner Theater & Stadtsäle complex in Landshut through 1:50 archival surveys and urban movement mapping.',
       description:
-        'Developed during M.Arch exchange studio at Technical University of Munich (TUM) under "The Beauty of Architectural Surfaces (Niemals nur oberflächlich!)", this conservation dossier documents the 19th-century Bernlochner Theater and Stadtsäle complex along the Isar River in Landshut. Combining multi-modal urban circulation mapping, bilingual annotation of historic Sheet No. 7 floor plans, and 1:50 archival longitudinal sections, the study diagnoses heritage circulation bottlenecks and historic brick-and-vault material assemblies.',
+        'Developed during M.Arch exchange studio at Technical University of Munich (TUM) under "The Beauty of Architectural Surfaces (Niemals nur oberflächlich!)", this conservation dossier documents the 19th-century Bernlochner Theater and Stadtsäle complex along the Isar River in Landshut. Combining multimodal urban circulation mapping, bilingual annotation of historic Sheet No. 7 floor plans, and 1:50 archival longitudinal sections, the study diagnoses heritage circulation bottlenecks and historic brick-and-vault material assemblies.',
       highlights: [
-        'Mapped multi-modal urban access around Ländtorplatz, Isarradweg cycling routes, Wittstraße transit, and backstage service loading.',
+        'Mapped multimodal urban access around Ländtorplatz, Isarradweg cycling routes, Wittstraße transit, and backstage service loading.',
         'Annotated historic 1840s Sheet No. 7 upper-floor theatre plans with bilingual architectural terminology for studio conservation teams.',
         'Compiled 1:50 archival longitudinal sections and ground-floor survey drawings detailing masonry vaults, timber roof trusses, and stage fly-tower structure.',
       ],
@@ -462,7 +462,7 @@ export const INITIAL_PORTFOLIO_DATA: PortfolioData = {
         {
           id: 'bt-p1',
           imageUrl: '/assets/portfolio/landshut/01-movement-map.jpg',
-          caption: 'Bernlochner Complex Multi-Modal Urban Movement & Access Map',
+          caption: 'Bernlochner Complex Multimodal Urban Movement & Access Map',
           plateNumber: 'PL. 01',
           scale: 'Urban Site',
         },
@@ -901,7 +901,7 @@ export const INITIAL_PORTFOLIO_DATA: PortfolioData = {
       honours: 'Munich & Landshut, Germany',
       coursework: [
         'The Beauty of Architectural Surfaces (Bernlochner-Komplex Conservation Studio)',
-        'Material Craft & Drawing — Brick, Lime Mortar & Fresco Stratigraphy',
+        'Material Craft & Drawing (Brick, Lime Mortar & Fresco Stratigraphy)',
         'Historic Theater Adaptive Reuse & Measured Heritage Survey',
       ],
     },
