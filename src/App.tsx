@@ -600,6 +600,14 @@ function PortfolioApp() {
             skillGroups={localizedData.skillGroups}
             ventures={localizedData.ventures}
             communityService={localizedData.communityService}
+            languages={localizedData.languages ?? INITIAL_PORTFOLIO_DATA.languages ?? []}
+            credentials={localizedData.credentials ?? INITIAL_PORTFOLIO_DATA.credentials ?? []}
+            pdfUrl={
+              localizedData.profile.pdfUrl &&
+              !localizedData.profile.pdfUrl.includes('CV_and_Portfolio_40e5cf32.pdf')
+                ? localizedData.profile.pdfUrl
+                : INITIAL_PORTFOLIO_DATA.profile.pdfUrl
+            }
             locale={locale}
             activeSkill={activeSkill}
             onToggleSkill={(skill) => setActiveSkill((prev) => (prev === skill ? null : skill))}

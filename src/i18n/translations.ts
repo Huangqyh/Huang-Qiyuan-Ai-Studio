@@ -1,7 +1,9 @@
 import {
   AdditionalVenture,
   CommunityServiceItem,
+  CredentialItem,
   EducationItem,
+  LanguageItem,
   Model3DItem,
   PortfolioData,
   PortfolioProject,
@@ -64,7 +66,7 @@ export const UI_TEXT = {
       platePrefix: 'PL. 00',
       inspectAriaPrefix: 'Inspect',
       metrics: {
-        honours: 'NUS M.Arch · Second Upper Honours',
+        honours: 'NUS B.A. (Arch) Hons · TUM Exchange',
         firms: 'Practice Traineeships · SG & Shanghai',
         projects: 'Studio, Climatic & BIM Projects',
         studies: 'Pen & Graphite Architectural Studies',
@@ -78,7 +80,7 @@ export const UI_TEXT = {
       categoryTabAria: 'Filter projects by discipline',
       categories: {
         All: 'All',
-        'M.Arch Exchange': 'M.Arch Exchange',
+        'M.Arch Exchange': 'TUM Exchange',
         'NUS Year 3': 'NUS Year 3',
         'NUS Year 2': 'NUS Year 2',
         'NUS Year 1': 'NUS Year 1',
@@ -124,6 +126,7 @@ export const UI_TEXT = {
       eyebrow: '04. Curriculum Vitae',
       heading: 'Practice, Education & Technical Proficiencies',
       printCv: 'Print CV',
+      downloadPdf: 'Download PDF',
       experienceHeading: 'Architectural Experience',
       highlightingRoles: 'Highlighting roles using',
       clearSkillAria: (skill: string) => `Clear ${skill} skill filter`,
@@ -137,6 +140,9 @@ export const UI_TEXT = {
       skillsHeading: 'Software & Technical Skills',
       resetSkill: 'Reset',
       skillsHint: 'Select any tool to highlight matching firms and filter portfolio projects.',
+      languagesCredentialsHeading: 'Languages & Credentials',
+      languagesLabel: 'Languages',
+      credentialsLabel: 'Licenses & Credentials',
       communityHeading: 'Community Service & Leadership',
       floatingFilterStatus: (skill: string, count: number) =>
         `Skill: ${skill} · ${count} ${count === 1 ? 'Work' : 'Works'}`,
@@ -253,7 +259,7 @@ export const UI_TEXT = {
       platePrefix: 'PL. 00',
       inspectAriaPrefix: '查看',
       metrics: {
-        honours: '新加坡国立大学建筑学硕士 · 二等一级荣誉',
+        honours: '新加坡国立大学建筑学荣誉学士 · TUM 交换',
         firms: '建筑事务所实习经历 · 新加坡与上海',
         projects: '设计课、气候建筑与 BIM 作品',
         studies: '钢笔与铅笔建筑观察手绘',
@@ -267,7 +273,7 @@ export const UI_TEXT = {
       categoryTabAria: '按类别筛选建筑作品',
       categories: {
         All: '全部',
-        'M.Arch Exchange': '硕士交流',
+        'M.Arch Exchange': '慕尼黑工大交换',
         'NUS Year 3': 'NUS 大三',
         'NUS Year 2': 'NUS 大二',
         'NUS Year 1': 'NUS 大一',
@@ -313,6 +319,7 @@ export const UI_TEXT = {
       eyebrow: '04. 个人简历',
       heading: '实践经历、教育背景与专业技能',
       printCv: '打印简历',
+      downloadPdf: '下载 PDF',
       experienceHeading: '建筑实践经历',
       highlightingRoles: '已高亮使用以下工具的经历：',
       clearSkillAria: (skill: string) => `清除 ${skill} 技能筛选`,
@@ -326,6 +333,9 @@ export const UI_TEXT = {
       skillsHeading: '软件与专业技术能力',
       resetSkill: '重置',
       skillsHint: '点击任意工具标签，可高亮关联实习经历并筛选对应作品集项目。',
+      languagesCredentialsHeading: '语言能力与执业资质',
+      languagesLabel: '语言能力',
+      credentialsLabel: '执业资质',
       communityHeading: '社区服务与领导力',
       floatingFilterStatus: (skill: string, count: number) =>
         `筛选工具：${skill} · 匹配 ${count} 项作品`,
@@ -413,12 +423,12 @@ export const UI_TEXT = {
 
 const ZH_PROFILE: Partial<ProfileInfo> = {
   fullName: '黄启元',
-  roleTitle: '建筑学硕士候选人 · 空间系统与适应性遗产',
-  institutionLine: '新加坡国立大学 (NUS) · 建筑学硕士（辅修经济学）',
+  roleTitle: '建筑学（荣誉）文学士候选人 · 空间系统与适应性遗产',
+  institutionLine: '新加坡国立大学 · 建筑学（荣誉）文学士（辅修经济学）· 慕尼黑工大交换',
   location: '新加坡 & 上海',
   availability: '开放建筑事务所实习与研究合作机会',
   statement:
-    '探索如何将适应性历史遗产框架、被动式热带气候构造与严谨的 BIM 施工图工作流结合，使当代城市建筑在延续物质文脉的同时持续演进。',
+    '新加坡国立大学建筑学本科（辅修经济学）暨慕尼黑工业大学交换生，拥有新加坡与上海建筑事务所实习经验——将适应性遗产保护、被动式热带气候构造、Rhino/Revit/AutoCAD 协同交付与 CEA 注册房产空间可视化融为一体。',
   heroPlateCaption: 'PL. 00 · 传统庭院门槛空间，铅笔与钢笔写生研究',
 };
 
@@ -597,6 +607,28 @@ const ZH_PROJECTS: Record<
       'bt-p2': { caption: '第七号历史平面图（二层）双语建筑术语图例标注', scale: '历史档案' },
       'bt-p3': { caption: '兰茨胡特市立剧院 1:50 纵剖面 — 观众厅、拱顶与舞台塔架', scale: '1:50' },
       'bt-p4': { caption: '伯恩洛赫纳剧院及市政厅底层现状测绘平面图', scale: '1:50 测绘' },
+    },
+  },
+  'tum-material-craft-stratigraphy': {
+    title: 'TUM 材料工艺与砖石地层学研究',
+    subtitle: '石灰砂浆透气力学、湿壁画修复对比与五层砖砌体构造分析',
+    studioOrContext: '慕尼黑工大 (TUM) 交换设计室 · 建筑表皮之美',
+    location: '德国 · 慕尼黑与兰茨胡特',
+    scale: '材料研究档案与 1:1 构造层序',
+    summary:
+      '基于材料科学的文化遗产保护档案，系统对比 1841 年伊萨尔河谷手工粘土砖五层剥蚀层序、高透气石灰砂浆与波特兰水泥修补失效机制，以及湿壁画与干壁画修复界面。',
+    description:
+      '完成于慕尼黑工业大学 (TUM) 交换设计室“建筑表皮之美（Niemals nur oberflächlich!）”专题研究。本研究结合粘土与纸砖物理实验模型、Rhino 8 五层爆炸轴测模型及历史抹灰层显微比对，定量揭示刚性不透水波特兰水泥勾缝如何阻滞毛细水蒸发并加速砖面起壳剥落，同时在伯恩洛赫纳剧院实地踏勘中记录了原生压光湿壁画（Buon Fresco）与后期干壁画（Secco）修补层的工艺差异。',
+    highlights: [
+      '在 Rhino 8 中构建五层风化砖砌体爆炸轴测模型，串联碳笔肌理写生、粘土砖基体、传统石灰砂浆与波特兰水泥修补层。',
+      '定量对比石灰砂浆、粘土砖与致密水泥填缝材料的水汽渗透率（透气性）与抗压刚度差异。',
+      '完成双阶段历史抹灰界面（原生湿壁画 vs. 后期粗糙干壁画补绘）及伯恩洛赫纳剧院观众厅现场测绘。',
+    ],
+    plates: {
+      'tum-mc-p1': { caption: '五层砖石剥蚀层序爆炸图 — 碳笔测绘、粘土砖、石灰砂浆与风化表层', scale: '轴测分析' },
+      'tum-mc-p2': { caption: '材料性能对比指数 — 水汽渗透率与抗压刚度（石灰砂浆 vs. 波特兰水泥）', scale: '材料数据' },
+      'tum-mc-p3': { caption: '双阶段抹灰表皮对比 — 原生压光湿壁画 vs. 后期干壁画补绘', scale: '1:1 表皮' },
+      'tum-mc-p4': { caption: '伯恩洛赫纳剧院观众厅挑台木构与抹灰层现场保护勘察', scale: '现场勘察' },
     },
   },
   'stretchable-skybridge-ar3223': {
@@ -793,7 +825,7 @@ const ZH_EXPERIENCES: Record<string, Partial<WorkExperience>> = {
 const ZH_EDUCATION: Record<string, Partial<EducationItem>> = {
   'edu-nus': {
     institution: '新加坡国立大学 (NUS)',
-    degree: '建筑学硕士学位（辅修经济学）',
+    degree: '建筑学（荣誉）文学士学位（辅修经济学）',
     period: '2023年8月 – 2027年5月',
     honours: '二等一级荣誉学位 (Second Upper Class Honours)',
     coursework: [
@@ -804,6 +836,17 @@ const ZH_EDUCATION: Record<string, Partial<EducationItem>> = {
       '建筑构造与结构体系',
       'AI 辅助设计',
       '气候生态与建筑',
+    ],
+  },
+  'edu-tum': {
+    institution: '慕尼黑工业大学 (TUM)',
+    degree: '建筑学院学生交换项目 (SEP)',
+    period: '2026年9月 – 2027年1月',
+    honours: '德国 · 慕尼黑与兰茨胡特',
+    coursework: [
+      '建筑表皮之美（伯恩洛赫纳历史剧院保护设计室）',
+      '材料工艺与绘图 — 砖砌体、石灰砂浆与湿壁画地层学',
+      '历史剧场适应性再利用与实测遗产调研',
     ],
   },
 };
@@ -827,7 +870,20 @@ const ZH_VENTURES: Record<string, Partial<AdditionalVenture>> = {
     title: '新加坡持牌房产咨询与空间改造可视化',
     category: '建筑空间与不动产策划',
     summary:
-      '通过新加坡房地产经纪人 (RES) 执照考试；善于结合定制三维建筑模型与室内改造效果图，帮助客户直观评估并推广房产空间潜力。',
+      '新加坡持牌房地产经纪人（CEA 注册 · 通过 RES 执业考试）；善于结合定制三维建筑模型与室内改造效果图，帮助客户直观评估并推广房产空间潜力。',
+  },
+};
+
+const ZH_LANGUAGES: Record<string, Partial<LanguageItem>> = {
+  'lang-en': { language: '英语', proficiency: '母语 / 双语流利' },
+  'lang-zh': { language: '中文（普通话）', proficiency: '母语 / 双语流利' },
+};
+
+const ZH_CREDENTIALS: Record<string, Partial<CredentialItem>> = {
+  'cred-res': {
+    title: '新加坡持牌房地产经纪人 (RES)',
+    issuer: '新加坡房地产代理理事会 (CEA)',
+    status: 'CEA 注册 · 通过 RES 执业考试',
   },
 };
 
@@ -1075,6 +1131,14 @@ export function localizePortfolioData(data: PortfolioData, locale: Locale): Port
     }),
     communityService: data.communityService.map((item) => {
       const zh = ZH_COMMUNITY[item.id];
+      return zh ? { ...item, ...zh } : item;
+    }),
+    languages: data.languages?.map((item) => {
+      const zh = ZH_LANGUAGES[item.id];
+      return zh ? { ...item, ...zh } : item;
+    }),
+    credentials: data.credentials?.map((item) => {
+      const zh = ZH_CREDENTIALS[item.id];
       return zh ? { ...item, ...zh } : item;
     }),
     sketches: data.sketches.map((sketch) => {

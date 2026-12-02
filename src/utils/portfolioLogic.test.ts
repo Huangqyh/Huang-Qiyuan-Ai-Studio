@@ -260,9 +260,9 @@ test('localizes portfolio data to Simplified Chinese while preserving canonical 
   assert.equal(zhData.projects[0].title, '渗透式运动走廊');
   assert.equal(zhData.projects[0].category, 'NUS Year 3');
   assert.ok(filterProjects(zhData.projects, 'NUS Year 3', '').length === 3);
-  assert.ok(filterProjects(zhData.projects, 'M.Arch Exchange', '').length === 1);
+  assert.ok(filterProjects(zhData.projects, 'M.Arch Exchange', '').length === 2);
   assert.ok(filterProjects(zhData.projects, 'Professional', '').length === 0);
-  assert.equal(INITIAL_PORTFOLIO_DATA.projects.length, 12);
+  assert.equal(INITIAL_PORTFOLIO_DATA.projects.length, 13);
   assert.equal(
     INITIAL_PORTFOLIO_DATA.projects.some((p) => p.id === 'paya-lebar-spatial-advisory'),
     false
@@ -271,6 +271,20 @@ test('localizes portfolio data to Simplified Chinese while preserving canonical 
   assert.equal(INITIAL_PORTFOLIO_DATA.experiences[0].id, 'exp-uci-2026');
   assert.equal(INITIAL_PORTFOLIO_DATA.experiences[0].period, 'May 2026 – Sep 2026');
   assert.equal(zhData.experiences[0].period, '2026年5月 – 2026年9月');
+  assert.equal(INITIAL_PORTFOLIO_DATA.education.length, 2);
+  assert.ok(INITIAL_PORTFOLIO_DATA.education[0].degree.includes('B.A. (Architecture) Hons'));
+  assert.equal(INITIAL_PORTFOLIO_DATA.education[1].institution, 'Technical University of Munich (TUM)');
+  assert.equal(zhData.languages?.length, 2);
+  assert.equal(zhData.credentials?.length, 1);
+
+  for (const group of INITIAL_PORTFOLIO_DATA.skillGroups) {
+    for (const skill of group.items) {
+      const hasProject = INITIAL_PORTFOLIO_DATA.projects.some((p) => doesSkillMatch(p.tools, skill));
+      const hasExp = getMatchingExperienceIds(INITIAL_PORTFOLIO_DATA.experiences, skill).size > 0;
+      const hasVenture = INITIAL_PORTFOLIO_DATA.ventures.some((v) => doesSkillMatch(v.tools, skill));
+      assert.ok(hasProject || hasExp || hasVenture, `Skill "${skill}" should match at least one item`);
+    }
+  }
   assert.equal(zhData.models[0].title, '渗透式运动走廊');
   assert.equal(zhData.models[3].variants?.length, 6);
   assert.equal(zhData.models[3].variants?.[0].label, 'RC 终版空间框架');

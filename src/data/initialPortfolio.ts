@@ -4,15 +4,15 @@ export const INITIAL_PORTFOLIO_DATA: PortfolioData = {
   profile: {
     fullName: 'Huang Qiyuan',
     roleTitle: 'Architecture Candidate · Spatial Systems & Adaptive Heritage',
-    institutionLine: 'National University of Singapore · M.Arch (Minor in Economics)',
+    institutionLine: 'National University of Singapore · B.A. (Architecture) Hons · TUM Exchange',
     location: 'Singapore & Shanghai',
     availability: 'Open to Architectural Internships & Collaborations',
     statement:
-      'Exploring how adaptive heritage frameworks, passive tropical tectonics, and rigorous BIM documentation can allow contemporary urban architecture to evolve while preserving material continuity.',
+      'Architecture undergraduate at NUS (Minor in Economics) and TUM exchange student with traineeships across Singapore and Shanghai — combining adaptive heritage conservation, passive tropical tectonics, coordinated Rhino/Revit/AutoCAD delivery, and CEA-registered real estate spatial visualization.',
     email: 'huangqiyuan@u.nus.edu',
     phone: '(+65) 9720 0380',
     linkedinUrl: 'https://www.linkedin.com/in/huangqiyuan',
-    pdfUrl: '/assets/aistudio/CV_and_Portfolio_40e5cf32.pdf',
+    pdfUrl: '/assets/pdf/Huang_Qiyuan_CV_and_Portfolio_2026.pdf',
     heroPlateUrl: '/assets/portfolio/page-01.jpg',
     heroPlateCaption: 'Plate 00 · Vernacular Courtyard Threshold, Graphite & Ink Study',
     gpaDisplay: '4.20 / 5.00',
@@ -27,7 +27,7 @@ export const INITIAL_PORTFOLIO_DATA: PortfolioData = {
       studioOrContext: 'NUS Design Studio · Year 3 Sem 2',
       location: 'Singapore Stadium & Running Track Precinct',
       scale: '1:200 & A0 Spreads',
-      tools: ['Rhino', 'AutoCAD', 'Illustrator', 'Photoshop'],
+      tools: ['Rhino', 'Grasshopper', 'AutoCAD', 'D5 Render', 'Illustrator', 'Photoshop'],
       summary:
         'A curved modular sports corridor bridging an outdoor running track and indoor stadium through hinged skeletal ribs, permeable activity decks, and a shared civic ground plane.',
       description:
@@ -120,7 +120,7 @@ export const INITIAL_PORTFOLIO_DATA: PortfolioData = {
       studioOrContext: 'NUS Studio CM · Year 3 Sem 1',
       location: 'Tanjong Pagar Conservation District, Singapore',
       scale: '1:50 & 1:100',
-      tools: ['Rhino', 'AutoCAD', 'Illustrator', 'Photoshop'],
+      tools: ['Rhino', 'Grasshopper', 'AutoCAD', 'Illustrator', 'InDesign', 'Photoshop'],
       summary:
         'Living conservation system disassembling Tanjong Pagar shophouses into an adaptable kit-of-parts informed by meso-urban circulation and surveillance diagnostics.',
       description:
@@ -306,7 +306,7 @@ export const INITIAL_PORTFOLIO_DATA: PortfolioData = {
       studioOrContext: 'NUS Studio Shin Yokoo (Unit 2) · Year 2',
       location: 'Tanjong Pagar & Wallich Street, Singapore',
       scale: '1:50 & 1:100',
-      tools: ['Rhino', 'AutoCAD', 'Illustrator', 'Photoshop'],
+      tools: ['Rhino', 'Grasshopper', 'AutoCAD', 'Illustrator', 'Photoshop'],
       summary:
         'Modular basswood dwelling units aggregated around a sculpted concrete core and orange exterior stair matrix on an infill plot in Tanjong Pagar.',
       featured: true,
@@ -445,10 +445,10 @@ export const INITIAL_PORTFOLIO_DATA: PortfolioData = {
       subtitle: 'Historic Surface Survey, 1:50 Section & Urban Movement Analysis',
       category: 'M.Arch Exchange',
       year: '2026',
-      studioOrContext: 'TUM Design Studio · Landshut Conservation',
+      studioOrContext: 'TUM Exchange Studio · Conservation & Adaptive Reuse',
       location: 'Landshut, Bavaria, Germany',
       scale: '1:50 & Urban Survey',
-      tools: ['Rhino', 'AutoCAD', 'Illustrator', 'Photoshop'],
+      tools: ['Rhino', 'AutoCAD', 'Illustrator', 'InDesign', 'Photoshop'],
       summary:
         'M.Arch exchange conservation study at TUM investigating the 1841 Bernlochner Theater & Stadtsäle complex in Landshut through 1:50 archival surveys and urban movement mapping.',
       description:
@@ -490,6 +490,56 @@ export const INITIAL_PORTFOLIO_DATA: PortfolioData = {
       ],
     },
     {
+      id: 'tum-material-craft-stratigraphy',
+      title: 'TUM Material Craft & Brick Stratigraphy',
+      subtitle: 'Lime Mortar Mechanics, Fresco-Secco Analysis & Five-Layer Masonry Study',
+      category: 'M.Arch Exchange',
+      year: '2026',
+      studioOrContext: 'TUM Exchange Studio · The Beauty of Architectural Surfaces',
+      location: 'Munich & Landshut, Germany',
+      scale: 'Material Dossier & 1:1 Stratigraphy',
+      tools: ['Rhino', 'Illustrator', 'InDesign', 'Physical Modeling'],
+      summary:
+        'Material-science conservation dossier examining 1841 Isar-valley clay brick stratigraphy, breathable lime mortar vs. Portland cement failure, and buon fresco / secco plaster repair phases.',
+      description:
+        'Produced at Technical University of Munich (TUM) under "The Beauty of Architectural Surfaces (Niemals nur oberflächlich!)", this material-craft investigation pairs physical clay-and-paper brick models with Rhino 8 exploded stratigraphy and historic plaster surface analysis. It demonstrates why impermeable Portland cement repointing traps capillary moisture and accelerates masonry spalling compared to sacrificial historic lime mortar, alongside a forensic comparison of original burnished buon fresco against later secco overpaint.',
+      highlights: [
+        'Modeled an exploded five-layer weathered brick stack in Rhino 8 linking charcoal relief drawing, clay brick units, lime mortar, and Portland cement failure.',
+        'Benchmarked vapor permeability against compressive rigidity across lime mortar, fired clay brick, and dense cementitious repair fills.',
+        'Documented dual-phase historic plaster execution (carbonated buon fresco vs. coarse secco repair) and auditorium conservation conditions at Bernlochner-Komplex.',
+      ],
+      plates: [
+        {
+          id: 'tum-mc-p1',
+          imageUrl: '/assets/portfolio/tum-material-craft/01-brick-5layer-stratigraphy.jpg',
+          caption: 'Exploded Five-Layer Brick Stratigraphy — Charcoal Relief, Clay Brick, Lime Mortar & Spalled Face',
+          plateNumber: 'PL. 01',
+          scale: 'Axonometric',
+        },
+        {
+          id: 'tum-mc-p2',
+          imageUrl: '/assets/portfolio/tum-material-craft/02-mortar-permeability-index.jpg',
+          caption: 'Material Behavior Index — Vapor Permeability vs. Compressive Rigidity (Lime vs. Portland Cement)',
+          plateNumber: 'PL. 02',
+          scale: 'Material Data',
+        },
+        {
+          id: 'tum-mc-p3',
+          imageUrl: '/assets/portfolio/tum-material-craft/03-fresco-vs-secco-plaster.jpg',
+          caption: 'Dual-Phase Plaster Surface Analysis — Original Burnished Buon Fresco vs. Later Secco Repair',
+          plateNumber: 'PL. 03',
+          scale: '1:1 Surface',
+        },
+        {
+          id: 'tum-mc-p4',
+          imageUrl: '/assets/portfolio/tum-material-craft/04-bernlochner-auditorium-survey.jpg',
+          caption: 'Bernlochner Theater Auditorium Balcony & Timber-Plaster Conservation Site Survey',
+          plateNumber: 'PL. 04',
+          scale: 'Site Survey',
+        },
+      ],
+    },
+    {
       id: 'stretchable-skybridge-ar3223',
       title: 'The Stretchable Skybridge',
       subtitle: 'Responsive Kinetic Rope Canopy & Public Realm Urban Link',
@@ -498,7 +548,7 @@ export const INITIAL_PORTFOLIO_DATA: PortfolioData = {
       studioOrContext: 'NUS AR3223 Urban Design · Year 3 Sem 1',
       location: 'Singapore Urban Plaza',
       scale: 'Urban Intervention',
-      tools: ['Rhino', 'Illustrator', 'Photoshop'],
+      tools: ['Rhino', 'Grasshopper', 'Twinmotion', 'Illustrator', 'Photoshop'],
       summary:
         'Kinetic rope-and-plank skybridge that contracts into a shaded commuter walkway by day and expands into a porous cultural canopy over public plazas at dusk.',
       description:
@@ -779,7 +829,7 @@ export const INITIAL_PORTFOLIO_DATA: PortfolioData = {
       role: 'Architectural Trainee',
       location: 'Singapore',
       period: 'May 2026 – Sep 2026',
-      tools: ['Rhino', 'AutoCAD', 'SketchUp'],
+      tools: ['Rhino', 'AutoCAD', 'SketchUp', 'Premiere Pro'],
       highlights: [
         'Developed residential interior design proposals and spatial layouts, translating client briefs into coordinated 3D Rhino/SketchUp studies and AutoCAD drawings.',
         'Conducted on-site visits to inspect existing spatial conditions and record measured surveys to inform design development and revisions.',
@@ -829,7 +879,7 @@ export const INITIAL_PORTFOLIO_DATA: PortfolioData = {
     {
       id: 'edu-nus',
       institution: 'National University of Singapore (NUS)',
-      degree: 'Master of Architecture with Minor in Economics',
+      degree: 'B.A. (Architecture) Hons with Minor in Economics',
       period: 'Aug 2023 – May 2027',
       gpa: '4.20 / 5.00',
       honours: 'Second Upper Class Honours',
@@ -843,6 +893,18 @@ export const INITIAL_PORTFOLIO_DATA: PortfolioData = {
         'Climate Ecology & Architecture',
       ],
     },
+    {
+      id: 'edu-tum',
+      institution: 'Technical University of Munich (TUM)',
+      degree: 'Student Exchange Programme (SEP) · Department of Architecture',
+      period: 'Sep 2026 – Jan 2027',
+      honours: 'Munich & Landshut, Germany',
+      coursework: [
+        'The Beauty of Architectural Surfaces (Bernlochner-Komplex Conservation Studio)',
+        'Material Craft & Drawing — Brick, Lime Mortar & Fresco Stratigraphy',
+        'Historic Theater Adaptive Reuse & Measured Heritage Survey',
+      ],
+    },
   ],
   skillGroups: [
     {
@@ -853,12 +915,12 @@ export const INITIAL_PORTFOLIO_DATA: PortfolioData = {
     {
       id: 'sg-modeling',
       category: '3D Modeling & Climate',
-      items: ['Rhino', 'SketchUp', 'Climate Studio', 'CFD'],
+      items: ['Rhino', 'Grasshopper', 'SketchUp', 'Climate Studio', 'CFD'],
     },
     {
       id: 'sg-adobe',
       category: 'Graphics & Post-Production',
-      items: ['Illustrator', 'Photoshop'],
+      items: ['Illustrator', 'Photoshop', 'InDesign', 'Premiere Pro'],
     },
     {
       id: 'sg-render',
@@ -886,7 +948,27 @@ export const INITIAL_PORTFOLIO_DATA: PortfolioData = {
       category: 'Architecture & Property',
       tools: ['SketchUp', 'Revit', 'Enscape'],
       summary:
-        'Passed the Singapore Real Estate Salesperson (RES) examination; leverages custom architectural models and spatial redesign visualizations to help clients evaluate and market properties.',
+        'Licensed Real Estate Salesperson (CEA Registered · RES Exam Passed); leverages custom architectural models and spatial redesign visualizations to help clients evaluate and market properties.',
+    },
+  ],
+  languages: [
+    {
+      id: 'lang-en',
+      language: 'English',
+      proficiency: 'Native / Bilingual Proficiency',
+    },
+    {
+      id: 'lang-zh',
+      language: 'Mandarin Chinese',
+      proficiency: 'Native / Bilingual Proficiency',
+    },
+  ],
+  credentials: [
+    {
+      id: 'cred-res',
+      title: 'Licensed Real Estate Salesperson (RES)',
+      issuer: 'Council for Estate Agencies (CEA), Singapore',
+      status: 'CEA Registered · RES Exam Passed',
     },
   ],
   communityService: [

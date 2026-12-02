@@ -1,11 +1,13 @@
-import { ChevronDown, Printer, X } from 'lucide-react';
+import { ChevronDown, Download, Printer, X } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
 import { useState } from 'react';
 import { Locale, UI_TEXT } from '../i18n/translations';
 import {
   AdditionalVenture,
   CommunityServiceItem,
+  CredentialItem,
   EducationItem,
+  LanguageItem,
   SkillGroup,
   WorkExperience,
 } from '../types/portfolio';
@@ -18,6 +20,9 @@ interface CurriculumVitaeSectionProps {
   skillGroups: SkillGroup[];
   ventures: AdditionalVenture[];
   communityService: CommunityServiceItem[];
+  languages: LanguageItem[];
+  credentials: CredentialItem[];
+  pdfUrl?: string;
   locale: Locale;
   activeSkill: string | null;
   onToggleSkill: (skill: string) => void;
@@ -30,6 +35,9 @@ export function CurriculumVitaeSection({
   skillGroups,
   ventures,
   communityService,
+  languages,
+  credentials,
+  pdfUrl,
   locale,
   activeSkill,
   onToggleSkill,
@@ -60,6 +68,18 @@ export function CurriculumVitaeSection({
           </div>
 
           <div className="flex flex-wrap items-center gap-2.5 no-print">
+            {pdfUrl && (
+              <a
+                href={pdfUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                download
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-medium text-[#141413] bg-white border border-[#D6D4CC] hover:border-[#9E3B2E] hover:text-[#9E3B2E] rounded-[2px] transition-colors whitespace-nowrap shrink-0"
+              >
+                <Download className="w-3.5 h-3.5" aria-hidden="true" />
+                {t.downloadPdf}
+              </a>
+            )}
             <button
               type="button"
               onClick={() => window.print()}
@@ -73,8 +93,52 @@ export function CurriculumVitaeSection({
 
         {/* Two-column editorial CV grid */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
-          {/* Left Main Column: Work Experience & Education */}
+          {/* Left Main Column: Education & Work Experience */}
           <div className="lg:col-span-8 space-y-12">
+            {/* Education */}
+            <div>
+              <div className="pb-3 mb-6 border-b border-[#D6D4CC]">
+                <h3 className="text-sm font-semibold text-[#141413]">{t.educationHeading}</h3>
+              </div>
+
+              <div className="space-y-5">
+                {education.map((edu) => (
+                  <article
+                    key={edu.id}
+                    className="bg-white border border-[#D6D4CC] rounded-[2px] p-5 sm:p-6 print-break-avoid"
+                  >
+                    <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 mb-2">
+                      <h4 className="font-editorial text-2xl font-semibold text-[#141413]">
+                        {edu.institution}
+                      </h4>
+                      <span className="font-mono-tabular text-xs text-[#6B6A65] shrink-0">
+                        {edu.period}
+                      </span>
+                    </div>
+
+                    <p className="text-sm font-medium text-[#2C2C2A] mb-3">{edu.degree}</p>
+
+                    {(edu.gpa || edu.honours) && (
+                      <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-[#575652] mb-4">
+                        {edu.gpa && (
+                          <span className="font-mono-tabular font-medium text-[#141413]">
+                            {t.gpaPrefix} {edu.gpa}
+                          </span>
+                        )}
+                        {edu.gpa && edu.honours && <span aria-hidden="true">·</span>}
+                        {edu.honours && <span>{edu.honours}</span>}
+                      </div>
+                    )}
+
+                    <p className="text-xs text-[#575652] leading-relaxed">
+                      <span className="font-semibold text-[#141413]">{t.courseworkLabel} </span>
+                      {edu.coursework.join(' · ')}
+                    </p>
+                  </article>
+                ))}
+              </div>
+            </div>
+
             {/* Architectural Practice Experience */}
             <div>
               <div className="flex items-center justify-between gap-4 pb-3 mb-6 border-b border-[#D6D4CC]">
@@ -190,46 +254,6 @@ export function CurriculumVitaeSection({
               </div>
             </div>
 
-            {/* Education */}
-            <div>
-              <div className="pb-3 mb-6 border-b border-[#D6D4CC]">
-                <h3 className="text-sm font-semibold text-[#141413]">{t.educationHeading}</h3>
-              </div>
-
-              <div className="space-y-5">
-                {education.map((edu) => (
-                  <article
-                    key={edu.id}
-                    className="bg-white border border-[#D6D4CC] rounded-[2px] p-5 sm:p-6 print-break-avoid"
-                  >
-                    <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 mb-2">
-                      <h4 className="font-editorial text-2xl font-semibold text-[#141413]">
-                        {edu.institution}
-                      </h4>
-                      <span className="font-mono-tabular text-xs text-[#6B6A65] shrink-0">
-                        {edu.period}
-                      </span>
-                    </div>
-
-                    <p className="text-sm font-medium text-[#2C2C2A] mb-3">{edu.degree}</p>
-
-                    <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-[#575652] mb-4">
-                      <span className="font-mono-tabular font-medium text-[#141413]">
-                        {t.gpaPrefix} {edu.gpa}
-                      </span>
-                      <span aria-hidden="true">·</span>
-                      <span>{edu.honours}</span>
-                    </div>
-
-                    <p className="text-xs text-[#575652] leading-relaxed">
-                      <span className="font-semibold text-[#141413]">{t.courseworkLabel} </span>
-                      {edu.coursework.join(' · ')}
-                    </p>
-                  </article>
-                ))}
-              </div>
-            </div>
-
             {/* Independent Fabrication & Real Estate Services */}
             <div>
               <div className="pb-3 mb-6 border-b border-[#D6D4CC]">
@@ -308,6 +332,52 @@ export function CurriculumVitaeSection({
                 ))}
               </div>
             </div>
+
+            {/* Languages & Credentials */}
+            {(languages.length > 0 || credentials.length > 0) && (
+              <div className="bg-white border border-[#D6D4CC] rounded-[2px] p-6 print-break-avoid">
+                <h3 className="text-sm font-semibold text-[#141413] pb-3 mb-5 border-b border-[#F0EFEA]">
+                  {t.languagesCredentialsHeading}
+                </h3>
+
+                <div className="space-y-5">
+                  {languages.length > 0 && (
+                    <div>
+                      <h4 className="font-mono-tabular uppercase tracking-wider text-[11px] font-medium text-[#6B6A65] mb-2.5">
+                        {t.languagesLabel}
+                      </h4>
+                      <ul className="space-y-1.5 text-xs">
+                        {languages.map((lang) => (
+                          <li key={lang.id} className="flex items-baseline justify-between gap-2">
+                            <span className="font-semibold text-[#141413]">{lang.language}</span>
+                            <span className="text-[#575652] text-right">{lang.proficiency}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+
+                  {credentials.length > 0 && (
+                    <div className={languages.length > 0 ? 'pt-4 border-t border-[#ECEAE2]' : ''}>
+                      <h4 className="font-mono-tabular uppercase tracking-wider text-[11px] font-medium text-[#6B6A65] mb-2.5">
+                        {t.credentialsLabel}
+                      </h4>
+                      <div className="space-y-3">
+                        {credentials.map((cred) => (
+                          <article key={cred.id}>
+                            <p className="text-xs font-semibold text-[#141413]">{cred.title}</p>
+                            <p className="text-xs text-[#575652] mt-0.5">{cred.issuer}</p>
+                            <p className="font-mono-tabular text-[11px] text-[#9E3B2E] mt-1">
+                              {cred.status}
+                            </p>
+                          </article>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+                </div>
+              </div>
+            )}
 
             {/* Community Service */}
             <div className="bg-white border border-[#D6D4CC] rounded-[2px] p-6 print-break-avoid">

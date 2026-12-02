@@ -47,9 +47,22 @@ export interface EducationItem {
   institution: string;
   degree: string;
   period: string;
-  gpa: string;
-  honours: string;
+  gpa?: string;
+  honours?: string;
   coursework: string[];
+}
+
+export interface LanguageItem {
+  id: string;
+  language: string;
+  proficiency: string;
+}
+
+export interface CredentialItem {
+  id: string;
+  title: string;
+  issuer: string;
+  status: string;
 }
 
 export interface SkillGroup {
@@ -141,6 +154,8 @@ export interface PortfolioData {
   skillGroups: SkillGroup[];
   ventures: AdditionalVenture[];
   communityService: CommunityServiceItem[];
+  languages?: LanguageItem[];
+  credentials?: CredentialItem[];
   sketches: SketchItem[];
   models: Model3DItem[];
 }
